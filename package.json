@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s01ubbn",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0mp",
+  "name": "BookBot",
+  "description": "concepts of urls and APIs",
   "scripts": {
     "start": "vite",
     "dev": "vite",
